@@ -1,0 +1,3 @@
+StegoDesktopApp medium test payload.
+Use this file when you want to verify that the sender, receiver, encryption, and decryption flow works normally on a local loopback test.
+This sample is longer than the short case and is suitable for ordinary functional testing.

@@ -1,0 +1,30 @@
+{
+  "app": {
+    "runtime_output_dir": "",
+    "last_sender_output_dir": "",
+    "last_packet_results": "",
+    "last_extracted_secret": "",
+    "last_received_packets_log": "",
+    "last_decrypted_secret": "",
+    "last_logs_dir": "logs\\2026-04-19\\encrypt_20260419_175643_260"
+  },
+  "sender": {
+    "host": "192.168.43.239",
+    "port": 8443,
+    "packet_count": 100,
+    "worker_count": 5,
+    "timeout": 5,
+    "secret_file": "output\\2026-04-19\\encrypt_20260419_175643_260\\encrypted.b64",
+    "public_key_file": "certs\\public.pem"
+  },
+  "receiver": {
+    "host": "0.0.0.0",
+    "port": 8443,
+    "cert_file": "certs\\server.crt",
+    "key_file": "certs\\server.key",
+    "private_key_file": "certs\\private.pem"
+  },
+  "crypto": {
+    "encrypt_input_file": "test_data\\plaintext\\secret_long.txt"
+  }
+}
